@@ -1,3 +1,4 @@
+/*! Copyright (c) 2026 Trinova Studio. Todos los derechos reservados. Ver LICENSE. */
 .ts-flow {
   --side: clamp(1.25rem, 4vw, 6rem);
   --gap: clamp(1rem, 1.8vw, 2.25rem);
